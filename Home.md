@@ -3,8 +3,8 @@
 - flask_restful
 - endpoints
     - http://../congestion
-        - GET?lat=y&long=z
-            - gets the congestion value at the location lat, long.
+        - GET?lat1=y&long1=z&lat2=owo&long2=uwu
+            - gets all nodes between lat1,long1 (top left) and lat2, long2 (top right)
     - http://../congestion_estimate
         - GET?lat=y&long=z&time=?
             - gets an estimated congestion
