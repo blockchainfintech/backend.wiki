@@ -9,6 +9,7 @@
         - GET?lat=y&long=z&time=?
             - gets an estimated congestion
     - http://../push_congestion
-        - POST {lat:x, long:y, value:z, id:UUID}, Authorization: Header
+        - POST {count:z, time:(RFC3339 time), node_id:UUID}, Authorization: Header
+        - GPS coords of node should be in database
 
 
